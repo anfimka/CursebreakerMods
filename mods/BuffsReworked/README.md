@@ -6,7 +6,7 @@ Eight buffs have a **30-second base cooldown** and last longer as your skills im
 
 ## Install and remove
 
-1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
 2. [Download BuffsReworked.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BuffsReworked/dist/BuffsReworked/BuffsReworked.dll). Create `BepInEx/plugins/BuffsReworked/` and place the downloaded DLL inside.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
@@ -27,3 +27,7 @@ Duration starts at 60 seconds and grows by 3.5% per level above 1. At level 10 i
 With **Empowered Casting**, **Bloodrage** or **Arrow Spree**, a killing blow of the matching type grants +1 spell, melee or ranged damage, up to +10. Each bonus has its own 60-second timer. A qualifying kill resets it even at the cap. When the timer ends, the whole stack expires.
 
 Hover over the effect icon to see the current bonus. With [BetterUI](../BetterUI/README.md), hold **Left Shift** on the trait for timer details.
+
+---
+
+Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.

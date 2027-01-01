@@ -10,8 +10,12 @@ Keep your inventory and equipped gear when you die. The mod takes effect as soon
 
 ## Install and remove
 
-1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
 2. [Download KeepInventory.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/KeepInventory/dist/KeepInventory/KeepInventory.dll). Create `BepInEx/plugins/KeepInventory/` and place the downloaded DLL inside.
 3. Start the game. This mod works in any language.
 
 Close the game before replacing DLLs to update or removing the `KeepInventory` folder to uninstall.
+
+---
+
+Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.

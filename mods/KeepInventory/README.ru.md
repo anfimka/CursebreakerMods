@@ -10,8 +10,12 @@
 
 ## Установка и удаление
 
-1. Установите BepInEx 5 [по инструкции](../../README.ru.md#первая-установка-на-windows) и закройте игру.
+1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
 2. [Скачайте KeepInventory.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/KeepInventory/dist/KeepInventory/KeepInventory.dll). Создайте папку `BepInEx/plugins/KeepInventory/` и поместите в неё скачанный файл.
 3. Запустите игру. Мод работает на любом языке.
 
 Для обновления замените DLL при закрытой игре. Для удаления уберите папку `KeepInventory` из `plugins`.
+
+---
+
+Автор — **anfimka**. В разработке, тестировании и подготовке документации помогал ChatGPT (Codex).

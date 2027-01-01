@@ -6,7 +6,7 @@ Spend less time chopping wood, mining, fishing and gathering plants. At level 10
 
 ## Install and remove
 
-1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
 2. [Download GatheringSpeed.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/GatheringSpeed/dist/GatheringSpeed/GatheringSpeed.dll). Create `BepInEx/plugins/GatheringSpeed/` and place the downloaded DLL inside.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
@@ -28,3 +28,7 @@ After the first launch, close the game and edit `BepInEx/config/cursebreaker.Gat
 The first four settings are percentage points per level above 1. Set a skill to `0` to disable its bonus. For example, `Fishing = 1` cuts the time by 20% at level 21. Use a decimal point.
 
 The cap is based on the original time. With the default cap a five-second attempt takes at least 0.5 seconds. Fast attempts can cut animations short. Version 1.3 imports older Russian settings unless the matching English key already exists.
+
+---
+
+Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.

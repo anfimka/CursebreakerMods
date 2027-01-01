@@ -16,7 +16,7 @@ Choose any of seven independent interface modules. For gear comparisons, start w
 
 ## Install and remove
 
-1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
 2. Download the DLLs you want from the table above. Create `BepInEx/plugins/BetterUI/` and place the downloaded files inside.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
@@ -45,3 +45,7 @@ After the first launch, close the game and open the relevant file in `BepInEx/co
 | AutoCastLift | 40 | 0–100 | Autocast icon lift. Use 0 for the original height. |
 
 With [BuffsReworked](../BuffsReworked/README.md), ability and trait previews use its duration rules. BetterUI alone does not change combat.
+
+---
+
+Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.

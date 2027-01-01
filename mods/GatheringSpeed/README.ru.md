@@ -6,7 +6,7 @@
 
 ## Установка и удаление
 
-1. Установите BepInEx 5 [по инструкции](../../README.ru.md#первая-установка-на-windows) и закройте игру.
+1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
 2. [Скачайте GatheringSpeed.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/GatheringSpeed/dist/GatheringSpeed/GatheringSpeed.dll). Создайте папку `BepInEx/plugins/GatheringSpeed/` и поместите в неё скачанный файл.
 3. Запустите игру. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
@@ -30,3 +30,7 @@
 Предел считается от исходного времени до бонусов экипировки. При стандартном пределе 90% попытка длительностью 5 с займёт минимум 0,5 с. При сильном ускорении анимация может прерваться.
 
 Версия 1.3 переносит прежние русские настройки. Если английский ключ уже существует, его значение сохраняется.
+
+---
+
+Автор — **anfimka**. В разработке, тестировании и подготовке документации помогал ChatGPT (Codex).
