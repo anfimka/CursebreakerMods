@@ -1,0 +1,6 @@
+{
+  "AlchemyHelp": "Percentage reduction for gathering herbs, vegetables, grains and eggs per Alchemy level above the first. Enter 0.5 for 0.5% or 0 to disable.",
+  "LimitHelp": "Maximum reduction in gathering time as a percentage, including equipment. Applies to all enabled skills.",
+  "RateHelp": "Percentage reduction per attempt for each level above the first. Enter 0.5 for 0.5% or 0 to disable.",
+  "TunnelHelp": "Apply the Mining bonus to rock strikes in tunnels. The pickaxe bonus still applies."
+}

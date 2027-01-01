@@ -1,0 +1,20 @@
+{
+  "APrayerChantThatHelpsAgainst": "A prayer chant that helps against restless spirits.\n\nIncreases damage against undead.",
+  "ArrowsAndCrossbowBoltsDealExtra": "Arrows and crossbow bolts deal extra area magic damage and slow enemies. Buff duration uses the higher of Archery or Sorcery.",
+  "BarnsySLiquorSetsTargetsOn": "Barnsy's liquor sets targets on fire when arrows hit. Burning damage and buff duration use the higher of Archery or Alchemy.",
+  "EachLevelAboveTheFirstIncreases": "Each level above the first increases duration by 3.5%. From level 100, the effect lasts until death or logout.",
+  "InMelee": "in melee",
+  "IncreasesManaRestoration": "Increases mana restoration.",
+  "IncreasesMeleeAndRangedProtection": "Increases melee and ranged protection.",
+  "IncreasesMeleeDamage": "Increases melee damage.",
+  "IncreasesRangedDamage": "Increases ranged damage.",
+  "IncreasesSpellResistance": "Increases spell resistance.",
+  "KillGrowth": "The bonus grows with each kill {0}. Maximum +{1}.",
+  "KillRefresh": "Each kill {0} resets the shared timer even at +{1}. When it expires, the entire bonus is lost.",
+  "KillStatus": "{0} +{1} (maximum +{2}).\nEach kill {3} resets the duration to {4} s.",
+  "KillTrait": "{0} +1 per kill {1} for {2} s. Maximum +{3}. ",
+  "Remaining": "Remaining: ∞",
+  "SorceryDurationRule": "Each Sorcery level above the first increases duration by 3.5%. From level 100, the effect lasts until death or logout.",
+  "WithARangedAttack": "with a ranged attack",
+  "WithMagic": "with magic"
+}
