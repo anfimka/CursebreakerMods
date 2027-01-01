@@ -48,4 +48,4 @@ With [BuffsReworked](../BuffsReworked/README.md), ability and trait previews use
 
 ---
 
-Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.
+**anfimka** developed and tested this mod with help from ChatGPT **Astra 6.3**.

@@ -30,4 +30,4 @@ Hover over the effect icon to see the current bonus. With [BetterUI](../BetterUI
 
 ---
 
-Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.
+**anfimka** developed and tested this mod with help from ChatGPT **Astra 6.3**.

@@ -26,6 +26,6 @@
 
 ## Авторство
 
-**anfimka** разработал моды и ModLocalization. ИИ-помощник проекта — **Astra 6.3**. В разработке, переводе и тестировании также помогал ChatGPT (Codex).
+**anfimka** разработал и протестировал моды и ModLocalization с помощью ChatGPT **Astra 6.3**.
 
 [Перевести моды](localization/TRANSLATING.ru.md) · [Помочь проекту](CONTRIBUTING.md) · [Лицензия MIT](LICENSE)

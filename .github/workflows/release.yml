@@ -23,4 +23,4 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: |
           [[ "$TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]] || exit 1
-          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Download only the packages you need. Extract each folder into BepInEx/plugins/. Закройте игру и распакуйте нужные папки в BepInEx/plugins/. Project AI assistant — Astra 6.3."
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Download only the packages you need. Extract each folder into BepInEx/plugins/. Закройте игру и распакуйте нужные папки в BepInEx/plugins/. Developed with help from ChatGPT **Astra 6.3**."

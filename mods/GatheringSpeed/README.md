@@ -31,4 +31,4 @@ The cap is based on the original time. With the default cap a five-second attemp
 
 ---
 
-Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.
+**anfimka** developed and tested this mod with help from ChatGPT **Astra 6.3**.

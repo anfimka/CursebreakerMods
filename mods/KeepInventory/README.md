@@ -18,4 +18,4 @@ Close the game before replacing DLLs to update or removing the `KeepInventory` f
 
 ---
 
-Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.
+**anfimka** developed and tested this mod with help from ChatGPT **Astra 6.3**.

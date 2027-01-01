@@ -26,6 +26,6 @@ Close the game first. Replace the old DLLs to update, or remove the mod’s fold
 
 ## Credits
 
-**anfimka** developed the mods and ModLocalization. **Astra 6.3** is credited as the project’s AI assistant. ChatGPT (Codex) also helped with development, translation and testing.
+**anfimka** developed and tested the mods and ModLocalization with help from ChatGPT **Astra 6.3**.
 
 [Translate the mods](localization/TRANSLATING.md) · [Contribute](CONTRIBUTING.md) · [MIT license](LICENSE)
