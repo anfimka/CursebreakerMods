@@ -1,23 +1,29 @@
 # BuffsReworked 1.3.0
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Install files](dist/BuffsReworked/) · [Translate this mod](../../localization/TRANSLATING.md)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/BuffsReworked/)
 
-Changes eight buffs in The Black Grimoire: Cursebreaker. Their base cooldown is 30 seconds. At levels 1–99, duration in seconds is 60 × 1.035 raised to the power of (level − 1), rounded once. At level 100, the buff lasts until death or logout. Recasting refreshes the timer. Mana costs still apply.
+Eight buffs have a **30-second base cooldown** and last longer as your skills improve. At level 100 they last until death or logout. Recasting refreshes the timer without stacking the effect. Mana costs still apply.
 
-The six spell buffs use Sorcery. Fire arrows use the higher of Archery and Alchemy. Ice arrows use the higher of Archery and Sorcery. The level is sampled when you cast.
+## Install and remove
 
-Three kill-based traits now grant +1 damage per eligible kill up to +10. Magic, melee and ranged bonuses have separate 60-second timers. Each qualifying kill refreshes its timer even at the cap. The whole stack expires together.
+1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+2. [Download BuffsReworked.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BuffsReworked/dist/BuffsReworked/BuffsReworked.dll). Create `BepInEx/plugins/BuffsReworked/` and place the downloaded DLL inside.
+3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
-BetterUI is optional. BetterAbilityTooltips shows the duration in its own row. BetterTraitTooltips shows the timer rules under Left Shift.
+Close the game before replacing DLLs to update or removing the `BuffsReworked` folder to uninstall.
 
-## Installation
+## Which skill sets the duration?
 
-Download **BuffsReworked.zip** from the release assets and extract the enclosed folder into `BepInEx/plugins/` with the game closed. If you have the source tree, use the folder below.
+| Buff | Skill |
+| --- | --- |
+| Oberon’s Spellscreen, Tassia’s Aegis, Varda’s Deadly Strikes, Wardane’s Flight of Arrows, Yrdan’s Meditation, Blessing of the Dreamguard | Sorcery |
+| Flaming Arrows | Higher of Archery and Alchemy |
+| Frozen Arrows | Higher of Archery and Sorcery |
 
-Install BepInEx 5 with HarmonyX. Close the game and copy `dist/BuffsReworked/` into `BepInEx/plugins/`. To uninstall, close the game and remove the `BuffsReworked` folder from plugins.
+Duration starts at 60 seconds and grows by 3.5% per level above 1. At level 10 it lasts 1 min 22 s, at 50 it lasts 5 min 24 s, and at 99 it lasts 29 min 7 s. Cast again after levelling up to get the longer duration. Burning still lasts 5 seconds and the slow lasts 2 seconds.
 
-English is built in. For Russian, install the full CursebreakerRu folder including ModLocalization.dll and Mods. Missing translations fall back to English. Restart after changing dictionaries. Configuration keys and logs stay in English.
+## Kill bonuses
 
-## Build and test
+With **Empowered Casting**, **Bloodrage** or **Arrow Spree**, a killing blow of the matching type grants +1 spell, melee or ranged damage, up to +10. Each bonus has its own 60-second timer. A qualifying kill resets it even at the cap. When the timer ends, the whole stack expires.
 
-Run `./tools/build.ps1` from this folder in PowerShell 7 on Windows. Use `-Game` to specify the installed game directory. The script compiles against the game and BepInEx assemblies, runs checks and writes to `dist/`. Installation is manual.
+Hover over the effect icon to see the current bonus. With [BetterUI](../BetterUI/README.md), hold **Left Shift** on the trait for timer details.

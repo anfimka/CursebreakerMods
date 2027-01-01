@@ -1,29 +1,30 @@
 # GatheringSpeed 1.3.0
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Install files](dist/GatheringSpeed/) · [Translate this mod](../../localization/TRANSLATING.md)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/GatheringSpeed/)
 
-Shortens individual gathering attempts in The Black Grimoire: Cursebreaker. Resource drops, experience, tools and equipment keep their normal rules. Very fast attempts can interrupt the original animations.
+Spend less time chopping wood, mining, fishing and gathering plants. At level 100 the default settings reduce a five-second fishing attempt to about **2.53 seconds** without equipment bonuses. Resource drops and XP follow the usual rules.
+
+## Install and remove
+
+1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+2. [Download GatheringSpeed.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/GatheringSpeed/dist/GatheringSpeed/GatheringSpeed.dll). Create `BepInEx/plugins/GatheringSpeed/` and place the downloaded DLL inside.
+3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
+
+Close the game before replacing DLLs to update or removing the `GatheringSpeed` folder to uninstall.
 
 ## Settings
 
-Use ModConfigMenu or edit `BepInEx/config/cursebreaker.GatheringSpeed.cfg` with the game closed. Use a decimal point. Version 1.3 imports the previous Russian keys when the corresponding English key is absent.
+After the first launch, close the game and edit `BepInEx/config/cursebreaker.GatheringSpeed.cfg`, or use ModConfigMenu. Changes in the menu apply to your next attempt.
 
-| Key | Default | Effect |
+| Setting | Default | What it controls |
 | --- | --- | --- |
-| Woodcutting, Mining, Fishing, Alchemy | 0.5 each | Percentage reduction per level above 1. Use 0 to disable a skill. Alchemy includes herbs, crops and eggs. |
-| Maximum time reduction | 90 | Caps the overall reduction including equipment at 1–90% of the original time. |
-| Speed up rock strikes | false | Applies Mining speed to rock strikes in tunnels. |
+| `Woodcutting` | 0.5 | Chopping time |
+| `Mining` | 0.5 | Ore gathering time |
+| `Fishing` | 0.5 | Time per fishing attempt |
+| `Alchemy` | 0.5 | Herbs, crops and eggs |
+| `Maximum time reduction` | 90 | Overall percentage cap including equipment, from 1 to 90 |
+| `Speed up rock strikes` | false | Extend the Mining bonus to rock strikes in tunnels |
 
-At level 100, the default rate leaves 50.5% of the time after equipment bonuses, subject to the cap. The cap keeps a 5-second fishing attempt at or above 0.5 seconds.
+The first four settings are percentage points per level above 1. Set a skill to `0` to disable its bonus. For example, `Fishing = 1` cuts the time by 20% at level 21. Use a decimal point.
 
-## Installation
-
-Download **GatheringSpeed.zip** from the release assets and extract the enclosed folder into `BepInEx/plugins/` with the game closed. If you have the source tree, use the folder below.
-
-Install BepInEx 5 with HarmonyX. Close the game and copy `dist/GatheringSpeed/` into `BepInEx/plugins/`. To uninstall, close the game and remove the `GatheringSpeed` folder from plugins.
-
-English is built in. For Russian, install the full CursebreakerRu folder including ModLocalization.dll and Mods. Missing translations fall back to English. Restart after changing dictionaries. Configuration keys and logs stay in English.
-
-## Build and test
-
-Run `./tools/build.ps1` from this folder in PowerShell 7 on Windows. Use `-Game` to specify the installed game directory. The script compiles against the game and BepInEx assemblies, runs checks and writes to `dist/`. Installation is manual.
+The cap is based on the original time. With the default cap a five-second attempt takes at least 0.5 seconds. Fast attempts can cut animations short. Version 1.3 imports older Russian settings unless the matching English key already exists.

@@ -1,23 +1,27 @@
-# The Black Grimoire: Cursebreaker
+# Моды для The Black Grimoire: Cursebreaker
 
-[English](README.md) · [Как перевести моды](localization/TRANSLATING.ru.md) · [Сборка и разработка](CONTRIBUTING.md)
+[English](README.md) · [Русификатор](https://github.com/anfimka/CursebreakerRu) · [Сообщить об ошибке](https://github.com/anfimka/CursebreakerMods/issues)
 
-Четыре независимых мода и русификатор. Устанавливайте только то, что вам нужно.
+Каждый мод работает самостоятельно. Откройте страницу нужного мода, чтобы скачать файлы и посмотреть настройки.
 
-| Проект | Файлы | Что меняется |
-| --- | --- | --- |
-| [BetterUI](mods/BetterUI/README.ru.md) | [BetterUI](mods/BetterUI/dist/BetterUI/) | Семь отдельных модулей интерфейса. Можно оставить только нужные DLL. |
-| [BuffsReworked](mods/BuffsReworked/README.ru.md) | [BuffsReworked](mods/BuffsReworked/dist/BuffsReworked/) | Длительность усилений зависит от навыков. Изменены бонусы за убийства. |
-| [GatheringSpeed](mods/GatheringSpeed/README.ru.md) | [GatheringSpeed](mods/GatheringSpeed/dist/GatheringSpeed/) | Скорость добычи растёт с уровнем навыка. Коэффициенты настраиваются. |
-| [KeepInventory](mods/KeepInventory/README.ru.md) | [KeepInventory](mods/KeepInventory/dist/KeepInventory/) | После смерти сохраняются инвентарь и экипировка. |
+| Мод | Что меняется в игре |
+| --- | --- |
+| [BetterUI](mods/BetterUI/README.ru.md) | Семь модулей на выбор. Сравнивайте экипировку, смотрите параметры заклинаний и узнавайте бонусы черт до их изучения. |
+| [BuffsReworked](mods/BuffsReworked/README.ru.md) | Длительность восьми усилений растёт вместе с навыком. С 100-го уровня они действуют до смерти или выхода из игры. |
+| [GatheringSpeed](mods/GatheringSpeed/README.ru.md) | Чем выше навык, тем быстрее добыча. Рубку, горное дело, рыбалку и сбор ресурсов для алхимии можно настроить отдельно. |
+| [KeepInventory](mods/KeepInventory/README.ru.md) | После смерти вещи остаются в инвентаре, а экипировка — на персонаже. |
 
-## Установка
+## Первая установка на Windows
 
-1. Установите BepInEx 5 с HarmonyX и закройте игру.
-2. В разделе [Releases](https://github.com/anfimka/CursebreakerMods/releases) → Assets скачайте нужные ZIP. Ссылки в таблице открывают папки сборок, где можно выбрать отдельную DLL и нажать **Download raw file**.
-3. Распакуйте каждую выбранную папку в `BepInEx/plugins/`. Проверьте путь на примере `BepInEx/plugins/KeepInventory/KeepInventory.dll`. Удалите дубликаты старых DLL.
-4. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu) из отдельного репозитория. Английский встроен в моды. Для других языков есть [инструкция](localization/TRANSLATING.ru.md).
+1. Закройте игру. В библиотеке Steam нажмите правой кнопкой на игру и выберите **Управление → Просмотреть локальные файлы**. В открывшейся папке находится `Cursebreaker.exe`.
+2. Если BepInEx 5 уже установлен, переходите к следующему шагу. Иначе скачайте [BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip), распакуйте рядом с `Cursebreaker.exe`, запустите игру один раз и закройте её.
+3. Скачайте DLL со страницы мода. В `BepInEx/plugins/` создайте папку с названием мода и положите туда DLL. Например, `BepInEx/plugins/KeepInventory/KeepInventory.dll`.
+4. Запустите игру. По умолчанию моды работают на английском. Для русского языка достаточно один раз установить [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
-## Исходники
+**Удобнее скачать всё сразу?** Откройте [общий архив](https://github.com/anfimka/CursebreakerMods/archive/refs/heads/main.zip), перейдите в `mods`, выберите мод и скопируйте папку из его каталога `dist` в `BepInEx/plugins/`. Если скачали отдельный ZIP из [Releases](https://github.com/anfimka/CursebreakerMods/releases), папка мода лежит прямо в архиве.
 
-В каждой папке мода есть исходники в `modules/` и скрипты сборки в `tools/`. Код, документация и шаблоны распространяются по [MIT](LICENSE). [Сборка форка](CONTRIBUTING.md).
+## Обновление и удаление
+
+Закройте игру. Для обновления замените старые DLL, для удаления уберите папку мода. Оставляйте только одну копию каждой DLL. Настройки хранятся отдельно в `BepInEx/config/`.
+
+[Перевести моды](localization/TRANSLATING.ru.md) · [Помочь проекту](CONTRIBUTING.md) · [Лицензия MIT](LICENSE)

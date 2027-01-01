@@ -1,31 +1,47 @@
 # BetterUI
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Install files](dist/BetterUI/) · [Translate this mod](../../localization/TRANSLATING.md)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/BetterUI/)
 
-Pick any combination of seven independent interface plugins for The Black Grimoire: Cursebreaker. Each DLL works on its own.
+Choose any of seven independent interface modules. For gear comparisons, start with **BetterInventory** and **BetterItemTooltips**. Each module works on its own.
 
-| Module | What changes |
+| Download DLL | What it does |
 | --- | --- |
-| WiderTooltips | Widens item, ability and trait tooltips. Set WidthPercent to 100–150 in the Layout section of cursebreaker.widertooltips.cfg. The default is 120. |
-| BetterCraftingUI | Enlarges the crafting window. A green recipe name means you have the level and materials for one craft. Inventory space is checked separately by the game. |
-| BetterInventory | Adds a panel with 21 equipment stats. Hover over a stat to see the calculation and applicable modifiers. |
-| BetterItemTooltips | Shows equipment bonuses to two decimal places. Hold Left Shift to preview swapping gear, including two-handed weapons and shields. |
-| BetterAbilityTooltips | Separates cast time from effect duration and adds damage, healing, range and other effect details where known. |
-| BetterTraitTooltips | Displays numerical effects in character creation and trait windows. Hold Left Shift for conditions, rounding and level scaling. |
-| BetterHUD | Centres effects and the action bar above the hotbar. Adjust icon size, spacing and the player autocast indicator in cursebreaker.betterhud.cfg. |
+| [BetterInventory](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterInventory.dll) | Hover over any of 21 equipment stats to see how gear, skills and active effects contribute. |
+| [BetterItemTooltips](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterItemTooltips.dll) | See item bonuses to two decimal places. Hold **Left Shift** to preview a gear swap, including a shield and a two-handed weapon. |
+| [BetterAbilityTooltips](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterAbilityTooltips.dll) | Check damage, healing, cast time and effect duration. For ranged attacks without a target, the preview covers all distances. |
+| [BetterTraitTooltips](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterTraitTooltips.dll) | Preview bonuses before learning a trait. Hold **Left Shift** to see conditions, rounding and the next skill threshold. |
+| [BetterCraftingUI](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterCraftingUI.dll) | Enlarges the crafting window. A green recipe name means you have the level and materials for one craft. Check your inventory space separately. |
+| [WiderTooltips](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/WiderTooltips.dll) | Widens item, ability and trait tooltips. Very long tooltips can still extend beyond the screen. |
+| [BetterHUD](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BetterUI/dist/BetterUI/BetterHUD.dll) | Centres effect icons above the hotbar and raises the action bar and autocast indicator. |
 
-Remove any older standalone copies of the same DLLs. You can remove individual modules from the BetterUI folder while the game is closed. Very long tooltips may extend beyond the screen. Try a larger WidthPercent if text wraps too often.
+## Install and remove
 
-BuffsReworked is optional. When installed, ability and trait previews use its duration rules.
+1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+2. Download the DLLs you want from the table above. Create `BepInEx/plugins/BetterUI/` and place the downloaded files inside.
+3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
-## Installation
+Close the game before replacing DLLs to update or removing the `BetterUI` folder to uninstall. To disable a single module, remove its DLL. Check for duplicate copies in older plugin folders.
 
-Download **BetterUI.zip** from the release assets and extract the enclosed folder into `BepInEx/plugins/` with the game closed. If you have the source tree, use the folder below.
+## Reading the tooltips
 
-Install BepInEx 5 with HarmonyX. Close the game and copy `dist/BetterUI/` into `BepInEx/plugins/`. To uninstall, close the game and remove the `BetterUI` folder from plugins.
+- **With this item** previews the totals after the swap. Equipping a two-handed weapon also removes your shield from the calculation.
+- **Mana Restoration** is measured per second. The item card shows the bonus from the item, while the character panel shows your total rate.
+- **Cast time** is how long the ability takes to use. **Effect duration** is how long its effect lasts.
+- Damage estimates assume a normal hit. Critical hits and target defences can change the result. Healing shows the full effect even when your health is full.
 
-English is built in. For Russian, install the full CursebreakerRu folder including ModLocalization.dll and Mods. Missing translations fall back to English. Restart after changing dictionaries. Configuration keys and logs stay in English.
+## Settings
 
-## Build and test
+After the first launch, close the game and open the relevant file in `BepInEx/config/`. Both use the `[Layout]` section.
 
-Run `./tools/build.ps1` from this folder in PowerShell 7 on Windows. Use `-Game` to specify the installed game directory. The script compiles against the game and BepInEx assemblies, runs checks and writes to `dist/`. Installation is manual.
+- **WiderTooltips** — in `cursebreaker.widertooltips.cfg`, set `WidthPercent` from 100 to 150. The default is 120. Use 100 for the original width.
+- **BetterHUD** — in `cursebreaker.betterhud.cfg`, use the settings below. Spacing is measured in UI units.
+
+| Setting | Default | Range | Effect |
+| --- | ---: | ---: | --- |
+| BuffScalePercent | 85 | 50–125 | Effect icon size, % |
+| CastScalePercent | 75 | 30–125 | Action bar, name and timer size, % |
+| PanelGap | 22 | 0–100 | Gap above the hotbar |
+| CastGap | 6 | 0–100 | Gap between icons and the action bar |
+| AutoCastLift | 40 | 0–100 | Autocast icon lift. Use 0 for the original height. |
+
+With [BuffsReworked](../BuffsReworked/README.md), ability and trait previews use its duration rules. BetterUI alone does not change combat.

@@ -1,17 +1,17 @@
 # KeepInventory
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Install files](dist/KeepInventory/)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/KeepInventory/)
 
-Keeps inventory and equipped items on death in The Black Grimoire: Cursebreaker. No new death pile is created. Previously dropped items remain where they were.
+Keep your inventory and equipped gear when you die. The mod takes effect as soon as you start the game. There are no settings.
 
-Scripted quest removal still applies. Manual drops, enemy loot, respawning and autosaving retain their original behaviour. There are no settings or additional player-facing strings. This plugin works with any language.
+- No new loot pile appears at the place of death.
+- Items you lost before installing the mod stay where they dropped.
+- Quests can still remove items. Manual drops, enemy loot, respawning and autosaving work as usual.
 
-## Installation
+## Install and remove
 
-Download **KeepInventory.zip** from the release assets and extract the enclosed folder into `BepInEx/plugins/` with the game closed. If you have the source tree, use the folder below.
+1. Follow the [BepInEx 5 setup instructions](../../README.md#first-installation-on-windows) and close the game.
+2. [Download KeepInventory.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/KeepInventory/dist/KeepInventory/KeepInventory.dll). Create `BepInEx/plugins/KeepInventory/` and place the downloaded DLL inside.
+3. Start the game. This mod works in any language.
 
-Install BepInEx 5 with HarmonyX. Close the game and copy `dist/KeepInventory/` into `BepInEx/plugins/`. To uninstall, close the game and remove the `KeepInventory` folder from plugins.
-
-## Build and test
-
-Run `./tools/build.ps1` from this folder in PowerShell 7 on Windows. Use `-Game` to specify the installed game directory. The script compiles against the game and BepInEx assemblies, runs checks and writes to `dist/`. Installation is manual.
+Close the game before replacing DLLs to update or removing the `KeepInventory` folder to uninstall.
