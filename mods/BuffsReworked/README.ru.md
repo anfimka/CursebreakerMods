@@ -1,13 +1,13 @@
 # BuffsReworked 1.3.0
 
-[English](README.md) · [Все моды](../../README.ru.md) · [Файлы мода](dist/BuffsReworked/)
+[English](README.md) · [Все моды](../../README.ru.md) · [Скачать BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip)
 
 У восьми усилений **базовая перезарядка составляет 30 с**. Длительность растёт вместе с навыком. На 100-м уровне усиление действует до смерти или выхода из игры. При повторном применении таймер обновляется, а эффекты не складываются. Расход маны сохраняется.
 
 ## Установка и удаление
 
 1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
-2. [Скачайте BuffsReworked.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BuffsReworked/dist/BuffsReworked/BuffsReworked.dll). Создайте папку `BepInEx/plugins/BuffsReworked/` и поместите в неё скачанный файл.
+2. Скачайте [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) и перетащите папку `BuffsReworked` из архива в `BepInEx/plugins/`.
 3. Запустите игру. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Для обновления замените DLL при закрытой игре. Для удаления уберите папку `BuffsReworked` из `plugins`.
@@ -47,4 +47,4 @@
 
 ---
 
-Автор — **anfimka**. В разработке, тестировании и подготовке документации помогал ChatGPT (Codex).
+Автор — **anfimka**. ИИ-помощник — **Astra 6.3**. В разработке и тестировании также помогал ChatGPT (Codex).

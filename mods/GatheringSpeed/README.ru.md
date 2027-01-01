@@ -1,13 +1,13 @@
 # GatheringSpeed 1.3.0
 
-[English](README.md) · [Все моды](../../README.ru.md) · [Файлы мода](dist/GatheringSpeed/)
+[English](README.md) · [Все моды](../../README.ru.md) · [Скачать GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip)
 
 Чем выше навык, тем быстрее рубка, добыча руды, рыбалка и сбор растений. Например, на 100-м уровне рыбалки попытка без бонусов экипировки занимает примерно **2,53 с вместо 5 с**. Правила выдачи ресурсов и опыта сохраняются.
 
 ## Установка и удаление
 
 1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
-2. [Скачайте GatheringSpeed.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/GatheringSpeed/dist/GatheringSpeed/GatheringSpeed.dll). Создайте папку `BepInEx/plugins/GatheringSpeed/` и поместите в неё скачанный файл.
+2. Скачайте [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) и перетащите папку `GatheringSpeed` из архива в `BepInEx/plugins/`.
 3. Запустите игру. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Для обновления замените DLL при закрытой игре. Для удаления уберите папку `GatheringSpeed` из `plugins`.
@@ -33,4 +33,4 @@
 
 ---
 
-Автор — **anfimka**. В разработке, тестировании и подготовке документации помогал ChatGPT (Codex).
+Автор — **anfimka**. ИИ-помощник — **Astra 6.3**. В разработке и тестировании также помогал ChatGPT (Codex).

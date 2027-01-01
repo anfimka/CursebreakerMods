@@ -1,6 +1,6 @@
 # BetterUI
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/BetterUI/)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Download BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip)
 
 Choose any of seven independent interface modules. For gear comparisons, start with **BetterInventory** and **BetterItemTooltips**. Each module works on its own.
 
@@ -17,7 +17,7 @@ Choose any of seven independent interface modules. For gear comparisons, start w
 ## Install and remove
 
 1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
-2. Download the DLLs you want from the table above. Create `BepInEx/plugins/BetterUI/` and place the downloaded files inside.
+2. Download [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) and extract the `BetterUI` folder into `BepInEx/plugins/`.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Close the game before replacing DLLs to update or removing the `BetterUI` folder to uninstall. To disable a single module, remove its DLL. Check for duplicate copies in older plugin folders.
@@ -48,4 +48,4 @@ With [BuffsReworked](../BuffsReworked/README.md), ability and trait previews use
 
 ---
 
-Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.
+Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.

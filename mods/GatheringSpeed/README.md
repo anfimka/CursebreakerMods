@@ -1,13 +1,13 @@
 # GatheringSpeed 1.3.0
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/GatheringSpeed/)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Download GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip)
 
 Spend less time chopping wood, mining, fishing and gathering plants. At level 100 the default settings reduce a five-second fishing attempt to about **2.53 seconds** without equipment bonuses. Resource drops and XP follow the usual rules.
 
 ## Install and remove
 
 1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
-2. [Download GatheringSpeed.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/GatheringSpeed/dist/GatheringSpeed/GatheringSpeed.dll). Create `BepInEx/plugins/GatheringSpeed/` and place the downloaded DLL inside.
+2. Download [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) and extract the `GatheringSpeed` folder into `BepInEx/plugins/`.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Close the game before replacing DLLs to update or removing the `GatheringSpeed` folder to uninstall.
@@ -31,4 +31,4 @@ The cap is based on the original time. With the default cap a five-second attemp
 
 ---
 
-Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.
+Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.

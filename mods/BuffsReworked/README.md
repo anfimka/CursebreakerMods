@@ -1,13 +1,13 @@
 # BuffsReworked 1.3.0
 
-[Русский](README.ru.md) · [All mods](../../README.md) · [Mod files](dist/BuffsReworked/)
+[Русский](README.ru.md) · [All mods](../../README.md) · [Download BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip)
 
 Eight buffs have a **30-second base cooldown** and last longer as your skills improve. At level 100 they last until death or logout. Recasting refreshes the timer without stacking the effect. Mana costs still apply.
 
 ## Install and remove
 
 1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
-2. [Download BuffsReworked.dll](https://github.com/anfimka/CursebreakerMods/raw/refs/heads/main/mods/BuffsReworked/dist/BuffsReworked/BuffsReworked.dll). Create `BepInEx/plugins/BuffsReworked/` and place the downloaded DLL inside.
+2. Download [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) and extract the `BuffsReworked` folder into `BepInEx/plugins/`.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Close the game before replacing DLLs to update or removing the `BuffsReworked` folder to uninstall.
@@ -30,4 +30,4 @@ Hover over the effect icon to see the current bonus. With [BetterUI](../BetterUI
 
 ---
 
-Created by **anfimka** with help from ChatGPT (Codex) on development, testing and documentation.
+Created by **anfimka**. AI assistant — **Astra 6.3**. ChatGPT (Codex) also helped with development and testing.

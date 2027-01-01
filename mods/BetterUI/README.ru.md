@@ -1,6 +1,6 @@
 # BetterUI
 
-[English](README.md) · [Все моды](../../README.ru.md) · [Файлы мода](dist/BetterUI/)
+[English](README.md) · [Все моды](../../README.ru.md) · [Скачать BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip)
 
 Выберите любые из семи независимых модулей интерфейса. Для сравнения экипировки начните с **BetterInventory** и **BetterItemTooltips**. Каждый модуль можно установить отдельно.
 
@@ -17,7 +17,7 @@
 ## Установка и удаление
 
 1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
-2. Скачайте нужные DLL из таблицы выше. Создайте папку `BepInEx/plugins/BetterUI/` и поместите в неё скачанные файлы.
+2. Скачайте [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) и перетащите папку `BetterUI` из архива в `BepInEx/plugins/`.
 3. Запустите игру. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Для обновления замените DLL при закрытой игре. Для удаления уберите папку `BetterUI` из `plugins`. Чтобы отключить один модуль, уберите только его DLL. Проверьте, что в других папках нет старых копий.
@@ -48,4 +48,4 @@
 
 ---
 
-Автор — **anfimka**. В разработке, тестировании и подготовке документации помогал ChatGPT (Codex).
+Автор — **anfimka**. ИИ-помощник — **Astra 6.3**. В разработке и тестировании также помогал ChatGPT (Codex).
