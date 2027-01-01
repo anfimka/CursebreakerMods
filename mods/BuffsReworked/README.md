@@ -12,25 +12,33 @@ Eight buffs have a **30-second base cooldown** and last longer as your skills im
 
 Close the game before replacing DLLs to update or removing the `BuffsReworked` folder to uninstall.
 
+## Reworked buffs
+
+The table shows duration and cooldown **before installing the mod**. With the mod, the first eight abilities have a **60 s** base duration and a **30 s** cooldown. The last three buffs come from learned traits and always last **60 s**.
+
+| Buff ID | Icon | Ability or trait | Original duration (s) | Original cooldown (s) | Skill or trigger | Effect |
+|---:|:---:|---|---:|---:|---|---|
+| 19 | ![Oberon’s Spellscreen](icons/19.png) | **Oberon’s Spellscreen** | 60 | 180 | Sorcery | Spell resistance |
+| 20 | ![Tassia’s Aegis](icons/20.png) | **Tassia’s Aegis** | 60 | 180 | Sorcery | Melee and ranged protection |
+| 68 | ![Varda’s Deadly Strikes](icons/68.png) | **Varda’s Deadly Strikes**<br>Trait · Student of Varda | 60 | 120 | Sorcery | Melee damage |
+| 69 | ![Wardane’s Flight of Arrows](icons/69.png) | **Wardane’s Flight of Arrows**<br>Trait · Student of Wardane | 60 | 120 | Sorcery | Ranged damage |
+| 70 | ![Yrdan’s Meditation](icons/70.png) | **Yrdan’s Meditation**<br>Trait · Student of Yrdan | 60 | 180 | Sorcery | Mana restoration |
+| 39 | ![Blessing of the Dreamguard](icons/39.png) | **Blessing of the Dreamguard** | 30 | 60 | Sorcery | Damage against undead |
+| 35 | ![Flaming Arrows](icons/35.png) | **Flaming Arrows** | 30 | 60 | Archery or Alchemy | Arrows ignite targets for 5 s. Burning damage uses the higher skill. |
+| 109 | ![Frozen Arrows](icons/109.png) | **Frozen Arrows** | 20 | 60 | Archery or Sorcery | Arrows and bolts deal area magic damage and slow enemies for 2 s. |
+| 44 | ![Soul Siphon](icons/44.png) | **Soul Siphon**<br>Trait · Empowered Casting | 20 | — | Spell kill | +1 spell damage |
+| 45 | ![Victor’s Vigor](icons/45.png) | **Victor’s Vigor**<br>Trait · Bloodrage | 20 | — | Melee kill | +1 melee damage |
+| 91 | ![Sniper’s Spoils](icons/91.png) | **Sniper’s Spoils**<br>Trait · Arrow Spree | 20 | — | Ranged kill | +1 ranged damage |
+
 ## Which skill sets the duration?
 
-| Buff | Skill |
-| --- | --- |
-| Oberon’s Spellscreen, Tassia’s Aegis, Varda’s Deadly Strikes, Wardane’s Flight of Arrows, Yrdan’s Meditation, Blessing of the Dreamguard | Sorcery |
-| Flaming Arrows | Higher of Archery and Alchemy |
-| Frozen Arrows | Higher of Archery and Sorcery |
+Base duration increases by 3.5% for every level above 1. Arrow buffs use the higher of the two listed skills. Cast again after levelling up to get the longer duration.
 
-Duration starts at 60 seconds and grows by 3.5% per level above 1. At level 10 it lasts 1 min 22 s, at 50 it lasts 5 min 24 s, and at 99 it lasts 29 min 7 s. Cast again after levelling up to get the longer duration. Burning still lasts 5 seconds and the slow lasts 2 seconds.
+At level 10 the buff lasts **1 min 22 s**, at 50 it lasts **5 min 24 s**, and at 99 it lasts **29 min 7 s**. At level 100 it lasts until death or logout.
 
 ## Kill bonuses
 
-Once you learn the corresponding trait, every qualifying killing blow **guarantees +1 damage**. The original chance roll is gone for these three bonuses. Each stacks up to +10.
-
-| Trait | Killing blow | Bonus per kill |
-| --- | --- | --- |
-| Empowered Casting | Spell | +1 spell damage |
-| Bloodrage | Melee attack | +1 melee damage |
-| Arrow Spree | Ranged attack | +1 ranged damage |
+Once you learn the corresponding trait, every qualifying killing blow guarantees **+1 damage**, up to **+10**. The killing blow determines which bonus you gain.
 
 Each bonus has its own 60-second timer, regardless of skill level. A matching kill refreshes the whole stack even at +10. For example, a ranged kill refreshes the ranged bonus while the spell damage timer keeps counting down. When a timer expires, you lose that entire stack. Other traits keep their usual chances to heal, restore mana or increase movement speed.
 
