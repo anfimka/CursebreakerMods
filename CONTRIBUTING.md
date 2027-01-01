@@ -29,7 +29,7 @@ Build a single project from its folder with `./tools/build.ps1 -Game $game`. The
 | BetterUI | Try a narrow and a wide tooltip near the screen edge. Hold and release Left Shift without moving the mouse. Compare a shield with a two-handed weapon and check the trainer price. |
 | BuffsReworked | Check recasts, simultaneous buffs, the level 100 infinity indicator, death and relogging. Compare duration with and without BetterUI. |
 | GatheringSpeed | Compare level 1 and 100 attempts, disable one skill, and check the cap with equipment. |
-| KeepInventory | Compare equipped gear and inventory across a normal death. Verify that scripted item removal still works. |
+| KeepInventory | Compare equipped gear and inventory across a normal death. Verify scripted item removal and check the death window icons, text and tutorial in both languages. Die twice in different places, reload and approach the latest marker within 5 metres. Check that it disappears and other icons remain. |
 
 ## Сборка и проверка
 
@@ -57,7 +57,7 @@ Build a single project from its folder with `./tools/build.ps1 -Game $game`. The
 
 ### KeepInventory
 
-Скрипт сборки проверяет сигнатуру `Player.DropItemsOnDeath()` и поведение префикса при отсутствующем, неактивном и активном обработчике задания.
+Скрипт сборки проверяет сигнатуру `Player.DropItemsOnDeath()` и поведение префикса при отсутствующем, неактивном и активном обработчике задания. На инструкциях из игровой сборки проверяются замены текста и значков в окне смерти и текста обучающей подсказки. Проверка меток охватывает замену старых значков, сохранение таймера, границу в 5 метров и удаление метки при возвращении.
 
 После обновления игры проверьте, что при активном обработчике задания исходный метод по-прежнему завершается до обычного выпадения вещей. Для проверки в игре сравните инвентарь и экипировку до смерти и после возрождения в месте, где обычно выпадают вещи.
 

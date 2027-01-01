@@ -13,9 +13,9 @@ $refs += "/reference:$core\0Harmony.dll", "/reference:$core\BepInEx.dll"
 $stage = (New-Item -ItemType Directory -Path (Join-Path $PSScriptRoot ([guid]::NewGuid().ToString()))).FullName
 try {
     [string[]]$sources = (Get-ChildItem "$root\modules\KeepInventory\*.cs").FullName
-    & $csc /nologo /target:library /optimize+ /nostdlib /noconfig /codepage:65001 @refs "/out:$stage\KeepInventory.dll" @sources
+    & $csc /nologo /target:library /optimize+ /nostdlib /noconfig /codepage:65001 @refs "/out:$stage\KeepInventory.dll" @sources "$root\modules\ModLocalization\Loc.cs"
     if ($LASTEXITCODE) { throw 'Compilation failed' }
-    & $csc /nologo /target:exe /optimize+ /nostdlib /noconfig /codepage:65001 @refs "/reference:$stage\KeepInventory.dll" "/out:$stage\Check.exe" "$PSScriptRoot\Check.cs"
+    & $csc /nologo /target:exe /optimize+ /nostdlib /noconfig /codepage:65001 @refs "/reference:$stage\KeepInventory.dll" "/out:$stage\Check.exe" "$PSScriptRoot\Check.cs" "$PSScriptRoot\CheckText.cs" "/reference:$core\Mono.Cecil.dll"
     if ($LASTEXITCODE) { throw 'Test compilation failed' }
     & "$stage\Check.exe" $managed $core $stage
     if ($LASTEXITCODE) { throw 'KeepInventory check failed' }
