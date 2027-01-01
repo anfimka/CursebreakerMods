@@ -18,6 +18,7 @@ Choose any of seven independent interface modules. For gear comparisons, start w
 
 1. Close the game. If you need the mod loader, [download BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) and follow the [setup instructions](../../README.md#first-installation-on-windows).
 2. Download [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) and extract the `BetterUI` folder into `BepInEx/plugins/`.
+   If you downloaded individual DLLs from the table, create `BepInEx/plugins/BetterUI/` and place the selected files there. You can skip the ZIP.
 3. Start the game. English is built in. For Russian, install [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Close the game before replacing DLLs to update or removing the `BetterUI` folder to uninstall. To disable a single module, remove its DLL. Check for duplicate copies in older plugin folders.

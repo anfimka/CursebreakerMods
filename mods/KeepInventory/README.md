@@ -5,7 +5,7 @@
 Keep your inventory and equipped gear when you die. The mod takes effect as soon as you start the game. There are no settings.
 
 - No new loot pile appears at the place of death.
-- Items you lost before installing the mod stay where they dropped.
+- Items lost before installation stay where they dropped. Return to the place of death to collect them.
 - Quests can still remove items. Manual drops, enemy loot, respawning and autosaving work as usual.
 
 ## Install and remove

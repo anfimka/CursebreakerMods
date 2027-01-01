@@ -23,4 +23,4 @@ jobs:
           TAG: ${{ inputs.tag }}
         run: |
           [[ "$TAG" =~ ^[a-zA-Z0-9][a-zA-Z0-9._-]*$ ]] || exit 1
-          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Download only the packages you need. Extract each folder into BepInEx/plugins/. Закройте игру и распакуйте нужные папки в BepInEx/plugins/. Developed with help from ChatGPT **Astra 6.3**."
+          gh release create "$TAG" release/* --target "$GITHUB_SHA" --draft --title "$TAG" --notes "Close the game. Install [BepInEx 5 for Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) if needed. Extract each selected mod folder into BepInEx/plugins/. [Installation guide](https://github.com/anfimka/CursebreakerMods#first-installation-on-windows) · [Установка на русском](https://github.com/anfimka/CursebreakerMods/blob/main/README.ru.md). **anfimka** developed and tested the mods and ModLocalization with help from ChatGPT **Astra 6.3**."

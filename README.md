@@ -6,10 +6,10 @@ Pick any combination of four independent mods. Choose your ZIP in [Releases](htt
 
 | Mod | What changes in the game | Download |
 | --- | --- | --- |
-| [BetterUI](mods/BetterUI/README.md) | Choose from seven interface upgrades. Compare gear, preview spell effects and check trait bonuses before learning them. | [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) |
-| [BuffsReworked](mods/BuffsReworked/README.md) | Eight buffs last longer as your skills improve. At level 100 they last until death or logout. | [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) |
-| [GatheringSpeed](mods/GatheringSpeed/README.md) | Spend less time gathering as you level up. Adjust woodcutting, mining, fishing and alchemy separately. | [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) |
-| [KeepInventory](mods/KeepInventory/README.md) | Keep your inventory and equipped gear when you die. | [KeepInventory.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/KeepInventory.zip) |
+| [BetterUI](mods/BetterUI/README.md) | Choose from seven interface upgrades. Compare gear, preview damage and healing, check trait bonuses and spot recipes you have the level and materials for. | [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) |
+| [BuffsReworked](mods/BuffsReworked/README.md) | Buffs last longer as your skills improve. At level 100 they last until death or logout. Some buffs are also more effective. For example, once you learn the relevant trait, each qualifying kill adds to your damage bonus. | [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) |
+| [GatheringSpeed](mods/GatheringSpeed/README.md) | Gather faster as your skills improve. Adjust woodcutting, mining, fishing and the collection of herbs, crops and eggs separately. | [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) |
+| [KeepInventory](mods/KeepInventory/README.md) | Keep your inventory and equipped gear when you die. Quests can still remove items. | [KeepInventory.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/KeepInventory.zip) |
 
 ## First installation on Windows
 

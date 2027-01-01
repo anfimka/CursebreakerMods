@@ -6,10 +6,10 @@
 
 | Мод | Что меняется в игре | Скачать |
 | --- | --- | --- |
-| [BetterUI](mods/BetterUI/README.ru.md) | Семь модулей на выбор. Сравнивайте экипировку, смотрите параметры заклинаний и узнавайте бонусы черт до их изучения. | [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) |
-| [BuffsReworked](mods/BuffsReworked/README.ru.md) | Длительность восьми усилений растёт вместе с навыком. С 100-го уровня они действуют до смерти или выхода из игры. | [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) |
-| [GatheringSpeed](mods/GatheringSpeed/README.ru.md) | Чем выше навык, тем быстрее добыча. Рубку, горное дело, рыбалку и сбор ресурсов для алхимии можно настроить отдельно. | [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) |
-| [KeepInventory](mods/KeepInventory/README.ru.md) | После смерти вещи остаются в инвентаре, а экипировка — на персонаже. | [KeepInventory.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/KeepInventory.zip) |
+| [BetterUI](mods/BetterUI/README.ru.md) | Семь модулей на выбор. Сравнивайте экипировку, проверяйте урон и лечение, изучайте бонусы черт и находите рецепты, для которых хватает материалов и уровня. | [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) |
+| [BuffsReworked](mods/BuffsReworked/README.ru.md) | Длительность усилений растёт вместе с навыком. С 100-го уровня они действуют до смерти или выхода из игры. Некоторые усиления стали эффективнее. Например, с изученной чертой каждое подходящее убийство даёт прибавку к урону. | [BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip) |
+| [GatheringSpeed](mods/GatheringSpeed/README.ru.md) | Чем выше навык, тем быстрее добыча. Настройте отдельно рубку, горное дело, рыбалку и сбор трав, овощей, злаков и яиц. | [GatheringSpeed.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/GatheringSpeed.zip) |
+| [KeepInventory](mods/KeepInventory/README.ru.md) | После смерти вещи остаются в инвентаре, а экипировка — на персонаже. Задания по-прежнему могут изымать предметы. | [KeepInventory.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/KeepInventory.zip) |
 
 ## Первая установка на Windows
 

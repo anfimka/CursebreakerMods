@@ -18,6 +18,7 @@
 
 1. Закройте игру. Если загрузчика ещё нет, [скачайте BepInEx 5 для Windows x64](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) и [следуйте инструкции](../../README.ru.md#первая-установка-на-windows).
 2. Скачайте [BetterUI.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BetterUI.zip) и перетащите папку `BetterUI` из архива в `BepInEx/plugins/`.
+   Если вы скачали отдельные DLL из таблицы, создайте папку `BepInEx/plugins/BetterUI/` и положите в неё только выбранные файлы. Весь архив в этом случае не нужен.
 3. Запустите игру. Для русского языка установите [CursebreakerRu](https://github.com/anfimka/CursebreakerRu).
 
 Для обновления замените DLL при закрытой игре. Для удаления уберите папку `BetterUI` из `plugins`. Чтобы отключить один модуль, уберите только его DLL. Проверьте, что в других папках нет старых копий.

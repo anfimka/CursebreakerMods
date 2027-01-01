@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md) · [All mods](../../README.md) · [Download BuffsReworked.zip](https://github.com/anfimka/CursebreakerMods/releases/latest/download/BuffsReworked.zip)
 
-Eight buffs have a **30-second base cooldown** and last longer as your skills improve. At level 100 they last until death or logout. Recasting refreshes the timer without stacking the effect. Mana costs still apply.
+Eight buffs have a **30-second base cooldown** and last longer as your skills improve. At level 100 they last until death or logout. Recasting refreshes the timer without stacking the effect. Mana costs still apply. The mod also improves damage bonuses from kills. No configuration is needed.
 
 ## Install and remove
 
@@ -24,9 +24,17 @@ Duration starts at 60 seconds and grows by 3.5% per level above 1. At level 10 i
 
 ## Kill bonuses
 
-With **Empowered Casting**, **Bloodrage** or **Arrow Spree**, a killing blow of the matching type grants +1 spell, melee or ranged damage, up to +10. Each bonus has its own 60-second timer. A qualifying kill resets it even at the cap. When the timer ends, the whole stack expires.
+Once you learn the corresponding trait, every qualifying killing blow **guarantees +1 damage**. The original chance roll is gone for these three bonuses. Each stacks up to +10.
 
-Hover over the effect icon to see the current bonus. With [BetterUI](../BetterUI/README.md), hold **Left Shift** on the trait for timer details.
+| Trait | Killing blow | Bonus per kill |
+| --- | --- | --- |
+| Empowered Casting | Spell | +1 spell damage |
+| Bloodrage | Melee attack | +1 melee damage |
+| Arrow Spree | Ranged attack | +1 ranged damage |
+
+Each bonus has its own 60-second timer, regardless of skill level. A matching kill refreshes the whole stack even at +10. For example, a ranged kill refreshes the ranged bonus while the spell damage timer keeps counting down. When a timer expires, you lose that entire stack. Other traits keep their usual chances to heal, restore mana or increase movement speed.
+
+Hover over the effect icon to see the current bonus. With BetterTraitTooltips from [BetterUI](../BetterUI/README.md), hold **Left Shift** on the trait for timer details.
 
 ---
 
