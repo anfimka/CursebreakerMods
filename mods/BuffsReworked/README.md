@@ -14,21 +14,21 @@ Close the game before replacing DLLs to update or removing the `BuffsReworked` f
 
 ## Reworked buffs
 
-The table shows duration and cooldown **before installing the mod**. With the mod, the first eight abilities have a **60 s** base duration and a **30 s** cooldown. The last three buffs come from learned traits and always last **60 s**.
+Times are shown as `without the mod -> with the mod`. The first eight abilities last longer as your skill increases. The three kill bonuses have a fixed duration and no cooldown.
 
-| Buff ID | Icon | Ability or trait | Original duration (s) | Original cooldown (s) | Skill or trigger | Effect |
+| Buff ID | Icon | Ability or trait | Base duration | Cooldown | Skill or trigger | Effect |
 |---:|:---:|---|---:|---:|---|---|
-| 19 | ![Oberon’s Spellscreen](icons/19.png) | **Oberon’s Spellscreen** | 60 | 180 | Sorcery | Spell resistance |
-| 20 | ![Tassia’s Aegis](icons/20.png) | **Tassia’s Aegis** | 60 | 180 | Sorcery | Melee and ranged protection |
-| 68 | ![Varda’s Deadly Strikes](icons/68.png) | **Varda’s Deadly Strikes**<br>Trait · Student of Varda | 60 | 120 | Sorcery | Melee damage |
-| 69 | ![Wardane’s Flight of Arrows](icons/69.png) | **Wardane’s Flight of Arrows**<br>Trait · Student of Wardane | 60 | 120 | Sorcery | Ranged damage |
-| 70 | ![Yrdan’s Meditation](icons/70.png) | **Yrdan’s Meditation**<br>Trait · Student of Yrdan | 60 | 180 | Sorcery | Mana restoration |
-| 39 | ![Blessing of the Dreamguard](icons/39.png) | **Blessing of the Dreamguard** | 30 | 60 | Sorcery | Damage against undead |
-| 35 | ![Flaming Arrows](icons/35.png) | **Flaming Arrows** | 30 | 60 | Archery or Alchemy | Arrows ignite targets for 5 s. Burning damage uses the higher skill. |
-| 109 | ![Frozen Arrows](icons/109.png) | **Frozen Arrows** | 20 | 60 | Archery or Sorcery | Arrows and bolts deal area magic damage and slow enemies for 2 s. |
-| 44 | ![Soul Siphon](icons/44.png) | **Soul Siphon**<br>Trait · Empowered Casting | 20 | — | Spell kill | +1 spell damage |
-| 45 | ![Victor’s Vigor](icons/45.png) | **Victor’s Vigor**<br>Trait · Bloodrage | 20 | — | Melee kill | +1 melee damage |
-| 91 | ![Sniper’s Spoils](icons/91.png) | **Sniper’s Spoils**<br>Trait · Arrow Spree | 20 | — | Ranged kill | +1 ranged damage |
+| 19 | ![Oberon’s Spellscreen](icons/19.png) | **Oberon’s Spellscreen** | 60 s -> 60 s | 180 s -> 30 s | Sorcery | Spell resistance |
+| 20 | ![Tassia’s Aegis](icons/20.png) | **Tassia’s Aegis** | 60 s -> 60 s | 180 s -> 30 s | Sorcery | Melee and ranged protection |
+| 68 | ![Varda’s Deadly Strikes](icons/68.png) | **Varda’s Deadly Strikes**<br>Trait · Student of Varda | 60 s -> 60 s | 120 s -> 30 s | Sorcery | Melee damage |
+| 69 | ![Wardane’s Flight of Arrows](icons/69.png) | **Wardane’s Flight of Arrows**<br>Trait · Student of Wardane | 60 s -> 60 s | 120 s -> 30 s | Sorcery | Ranged damage |
+| 70 | ![Yrdan’s Meditation](icons/70.png) | **Yrdan’s Meditation**<br>Trait · Student of Yrdan | 60 s -> 60 s | 180 s -> 30 s | Sorcery | Mana restoration |
+| 39 | ![Blessing of the Dreamguard](icons/39.png) | **Blessing of the Dreamguard** | 30 s -> 60 s | 60 s -> 30 s | Sorcery | Damage against undead |
+| 35 | ![Flaming Arrows](icons/35.png) | **Flaming Arrows** | 30 s -> 60 s | 60 s -> 30 s | Archery or Alchemy | Arrows ignite targets for 5 s. Burning damage uses the higher skill. |
+| 109 | ![Frozen Arrows](icons/109.png) | **Frozen Arrows** | 20 s -> 60 s | 60 s -> 30 s | Archery or Sorcery | Arrows and bolts deal area magic damage and slow enemies for 2 s. |
+| 44 | ![Soul Siphon](icons/44.png) | **Soul Siphon**<br>Trait · Empowered Casting | 20 s -> 60 s | none -> none | Spell kill | +1 spell damage |
+| 45 | ![Victor’s Vigor](icons/45.png) | **Victor’s Vigor**<br>Trait · Bloodrage | 20 s -> 60 s | none -> none | Melee kill | +1 melee damage |
+| 91 | ![Sniper’s Spoils](icons/91.png) | **Sniper’s Spoils**<br>Trait · Arrow Spree | 20 s -> 60 s | none -> none | Ranged kill | +1 ranged damage |
 
 ## Which skill sets the duration?
 
